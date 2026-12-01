@@ -1,0 +1,3 @@
+# Adopt AI
+
+Adopt AI is AI native accounting and bookkeeping software. The current product, pricing and integrations are at https://www.adopt.ai and https://www.adopt.ai/llms.txt.
