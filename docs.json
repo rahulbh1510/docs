@@ -249,5 +249,10 @@
       "github": "https://github.com/adoptai/",
       "linkedin": "https://www.linkedin.com/company/getadoptai/"
     }
+  },
+  "seo": {
+    "metatags": {
+      "noindex": "true"
+    }
   }
 }
